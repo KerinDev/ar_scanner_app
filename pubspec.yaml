@@ -1,0 +1,31 @@
+name: ar_scanner_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Librerías necesarias
+  cupertino_icons: ^1.0.8
+  mobile_scanner: ^7.2.0
+  url_launcher: ^6.3.2
+  model_viewer_plus: ^1.10.0
+  syncfusion_flutter_pdfviewer: ^32.1.20
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Asegúrate de mantener esta sangría (espaciado) exacta:
+  assets:
+    - assets/models/
+    - assets/pdfs/
